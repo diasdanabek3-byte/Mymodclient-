@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "mymod",
+  "version": "1.0.0",
+  "name": "MyMod Client",
+  "environment": "client",
+  "entrypoints": { "client": ["mymod.MyModClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "fabric-api": "*" }
+}
